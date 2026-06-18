@@ -1,0 +1,16 @@
+version: "3.9"
+
+# Step 1: Docker is not required yet — run the API directly with uvicorn.
+# This file is a placeholder for Step 3+ when we add a database and need
+# multi-service orchestration.
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile   # will be created in a later step
+    ports:
+      - "8000:8000"
+    # environment:
+    #   - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    #   - DATABASE_URL=${DATABASE_URL}
