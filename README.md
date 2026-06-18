@@ -2,8 +2,6 @@
 
 An AI-powered startup pitch deck analysis platform.
 
-> **Current status — Step 7 complete.** Every analysis response now includes a rule-based quality evaluation — 4 checks, an overall score, and a list of warnings — so callers can see how confident the AI was in its findings.
-
 ---
 
 ## Project Structure
